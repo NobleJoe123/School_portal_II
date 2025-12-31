@@ -68,7 +68,7 @@ def student_login(request):
             username = form.cleaned_data['username']
             password = form.cleaned_data['password']
 
-            student_models = [jss1, jss2, jss3, ss1, ss2, ss3]
+            student_models = [JSS1, JSS2, JSS3, SS1, SS2, SS3]
             student = None
 
             for model in student_models:
@@ -182,7 +182,7 @@ def student_dashboard(request):
         return redirect('student_login')
     
     student = None
-    for model in [jss1, jss2, jss3, ss1, ss2, ss3]:
+    for model in [JSS1, JSS2, JSS3, SS1, SS2, SS3]:
         try:
             student = model.objects.get(id=user_id)
             break
